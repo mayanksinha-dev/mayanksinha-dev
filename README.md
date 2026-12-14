@@ -50,9 +50,17 @@ class MayankSinha:
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
 
-<img height="48" src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,scikitlearn,opencv,numpy,pandas,huggingface&theme=dark" />
+<!-- NumPy -->
+<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy" height="60" alt="NumPy" />
 
-<img height="48" width="48" src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ultralytics.svg" alt="YOLO" />
+<!-- Pandas -->
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" height="60" alt="Pandas" />
+
+<!-- YOLO -->
+<img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ultralytics.svg" height="60" width="60" alt="YOLO" />
+
+<!-- Hugging Face -->
+<img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface" height="60" alt="Hugging Face" />
 
 **Application Development**
 
