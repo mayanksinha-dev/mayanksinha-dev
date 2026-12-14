@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="472" viewBox="0 0 960 472" role="img" aria-labelledby="title desc">
+<title id="title">Mayank Sinha — GitHub in numbers</title>
+<desc id="desc">Dashboard awaiting the first GitHub Actions data refresh.</desc>
+<rect x="1" y="1" width="958" height="470" rx="18" fill="#0d1020" stroke="#282e46"/>
+<text x="26" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#4ade80" text-anchor="start">GITHUB / ANALYTICS</text>
+<text x="26" y="62" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="650" fill="#e2e8f0" text-anchor="start">Mayank Sinha — in numbers</text>
+<text x="934" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" text-anchor="end">PUBLIC CONTRIBUTIONS</text>
+<text x="934" y="60" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="end">Awaiting first data refresh</text>
+<rect x="24" y="82" width="296" height="108" rx="13" fill="#15192e" stroke="#282e46"/>
+<text x="41" y="105" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="650" fill="#94a3b8" text-anchor="start">CONTRIBUTIONS</text>
+<text x="41" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#4ade80" text-anchor="start">—</text>
+<text x="41" y="174" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Last 30 days</text>
+<rect x="332" y="82" width="296" height="108" rx="13" fill="#15192e" stroke="#282e46"/>
+<text x="349" y="105" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="650" fill="#94a3b8" text-anchor="start">CURRENT STREAK</text>
+<text x="349" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#4ade80" text-anchor="start">—</text>
+<text x="349" y="174" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Consecutive active days</text>
+<rect x="640" y="82" width="296" height="108" rx="13" fill="#15192e" stroke="#282e46"/>
+<text x="657" y="105" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="650" fill="#94a3b8" text-anchor="start">ACTIVE DAYS</text>
+<text x="657" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#4ade80" text-anchor="start">—</text>
+<text x="657" y="174" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Last 30 days</text>
+<rect x="24" y="204" width="560" height="224" rx="13" fill="#15192e" stroke="#282e46"/>
+<rect x="596" y="204" width="340" height="224" rx="13" fill="#15192e" stroke="#282e46"/>
+<text x="42" y="231" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650" fill="#e2e8f0" text-anchor="start">Contribution trend</text>
+<text x="42" y="249" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">12 rolling weeks · 7-day totals</text>
+<text x="614" y="231" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650" fill="#e2e8f0" text-anchor="start">Weekly cadence</text>
+<text x="614" y="249" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Activity by weekday · last 84 days</text>
+<text x="304" y="329" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="middle">Trend appears after the first refresh</text>
+<text x="766" y="329" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="middle">Cadence appears after refresh</text>
+<text x="26" y="452" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#94a3b8" text-anchor="start">SOURCE: GITHUB CONTRIBUTION CALENDAR</text>
+<text x="934" y="452" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#94a3b8" text-anchor="end">Activity includes more than commits</text>
+</svg>
