@@ -50,10 +50,13 @@ class MayankSinha:
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
 
-<img src="./assets/icons/numpy-tile.svg" width="60" height="60" alt="NumPy" />
-<img src="./assets/icons/pandas-tile.svg" width="60" height="60" alt="Pandas" />
-<img src="./assets/icons/yolo-tile.svg" width="60" height="60" alt="YOLO" />
-<img src="./assets/icons/huggingface-tile.svg" width="60" height="60" alt="Hugging Face" />
+<img src="./assets/icons/numpy-tile.svg" width="48" height="48" alt="NumPy" />
+&nbsp;
+<img src="./assets/icons/pandas-tile.svg" width="48" height="48" alt="Pandas" />
+&nbsp;
+<img src="./assets/icons/yolo-tile.svg" width="48" height="48" alt="YOLO" />
+&nbsp;
+<img src="./assets/icons/huggingface-tile.svg" width="48" height="48" alt="Hugging Face" />
 
 **Application Development**
 
