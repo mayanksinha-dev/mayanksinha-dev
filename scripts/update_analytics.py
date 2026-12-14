@@ -1,4 +1,4 @@
-"""Render public GitHub contribution analytics using the GraphQL API."""
+﻿"""Render public GitHub contribution analytics using the GraphQL API."""
 import os, json, urllib.request
 from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
@@ -8,7 +8,7 @@ from collections import defaultdict
 USER = os.getenv('GITHUB_USERNAME', 'mayanksinha-dev')
 OUT = Path(__file__).resolve().parents[1] / 'assets' / 'analytics-grid.svg'
 TODAY = datetime.now(timezone.utc).date()
-DARK, PANEL, BORDER, TEXT, MUTED, GREEN = '#0d1020','#15192e','#282e46','#e2e8f0','#94a3b8','#4ade80'
+DARK, PANEL, BORDER, TEXT, MUTED, GREEN = '#0d1020','#101D35','#282e46','#EAF4FF','#94a3b8','#38BDF8'
 
 def fetch():
     token = os.environ['GITHUB_TOKEN']
@@ -40,20 +40,20 @@ def render(counts=None):
     for i in range(84):
         d=TODAY-timedelta(days=i); weekdays[d.weekday()]+=counts.get(d,0)
     active=sum(counts.get(TODAY-timedelta(days=i),0)>0 for i in range(30))
-    parts=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="472" viewBox="0 0 960 472" role="img" aria-labelledby="title desc">', '<title id="title">Mayank Sinha — GitHub in numbers</title>', '<desc id="desc">'+(f'{total(30)} contributions in 30 days, {streak} day streak, {active} active days in 30 days.' if live else 'Dashboard awaiting the first GitHub Actions data refresh.')+'</desc>']
+    parts=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="472" viewBox="0 0 960 472" role="img" aria-labelledby="title desc">', '<title id="title">Mayank Sinha â€” GitHub in numbers</title>', '<desc id="desc">'+(f'{total(30)} contributions in 30 days, {streak} day streak, {active} active days in 30 days.' if live else 'Dashboard awaiting the first GitHub Actions data refresh.')+'</desc>']
     def rect(x,y,w,h,fill=PANEL,stroke=BORDER,rx=13): parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}"/>')
     def txt(x,y,s,size=12,color=MUTED,weight=400,anchor='start'):
         parts.append(f'<text x="{x}" y="{y}" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{escape(str(s))}</text>')
     def line(x1,y1,x2,y2,color=BORDER): parts.append(f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{color}" fill="none"/>')
     rect(1,1,958,470,DARK,BORDER,18)
-    txt(26,32,'GITHUB / ANALYTICS',11,GREEN,700); txt(26,62,'Mayank Sinha — in numbers',24,TEXT,650)
+    txt(26,32,'GITHUB / ANALYTICS',11,GREEN,700); txt(26,62,'Mayank Sinha â€” in numbers',24,TEXT,650)
     txt(934,32,'PUBLIC CONTRIBUTIONS',11,MUTED,600,'end'); txt(934,60,('Updated '+str(TODAY)+' UTC') if live else 'Awaiting first data refresh',11,MUTED,400,'end')
     metrics=[('CONTRIBUTIONS',total(30),'Last 30 days'),('CURRENT STREAK',streak,'Consecutive active days'),('ACTIVE DAYS',f'{active} / 30','Last 30 days')]
     for i,(name,value,sub) in enumerate(metrics):
-        x=24+i*308; rect(x,82,296,108); txt(x+17,105,name,11,MUTED,650); txt(x+17,148,value if live else '—',32,GREEN,700); txt(x+17,174,sub,11,MUTED)
+        x=24+i*308; rect(x,82,296,108); txt(x+17,105,name,11,MUTED,650); txt(x+17,148,value if live else 'â€”',32,GREEN,700); txt(x+17,174,sub,11,MUTED)
     rect(24,204,560,224); rect(596,204,340,224)
-    txt(42,231,'Contribution trend',15,TEXT,650); txt(42,249,'12 rolling weeks · 7-day totals',11,MUTED)
-    txt(614,231,'Weekly cadence',15,TEXT,650); txt(614,249,'Activity by weekday · last 84 days',11,MUTED)
+    txt(42,231,'Contribution trend',15,TEXT,650); txt(42,249,'12 rolling weeks Â· 7-day totals',11,MUTED)
+    txt(614,231,'Weekly cadence',15,TEXT,650); txt(614,249,'Activity by weekday Â· last 84 days',11,MUTED)
     if live:
         maximum=max(weekly+[1]); top,base=269,382; scale=(base-top)/maximum
         for k in range(4):
@@ -78,3 +78,4 @@ def render(counts=None):
 if __name__=='__main__':
     import sys
     render(None if '--placeholder' in sys.argv else fetch())
+

@@ -1,16 +1,16 @@
-<!-- ==================== HEADER ==================== -->
+﻿<!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07110D,50:103D2C,100:36BC8B&height=170&section=header&text=Mayank%20Sinha&fontSize=48&fontColor=E6FFF3&fontAlignY=37&desc=AI%20%2F%20ML%20Developer%20%7C%20Research%20Enthusiast&descSize=15&descAlignY=60" alt="Mayank Sinha" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1A,50:102A56,100:38BDF8&height=170&section=header&text=Mayank%20Sinha&fontSize=48&fontColor=EAF4FF&fontAlignY=37&desc=AI%20%2F%20ML%20Developer%20%7C%20Research%20Enthusiast&descSize=15&descAlignY=60" alt="Mayank Sinha" />
 
   <a href="https://github.com/mayanksinha-dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=36BC8B&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Exploring+the+mathematics+behind+AI;Learning+through+research+and+experimentation;Turning+ideas+into+real-world+solutions" alt="Building intelligent systems, exploring AI mathematics, research and experimentation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Exploring+the+mathematics+behind+AI;Learning+through+research+and+experimentation;Turning+ideas+into+real-world+solutions" alt="Building intelligent systems, exploring AI mathematics, research and experimentation" />
   </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/memayanksinha"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=36BC8B" alt="LinkedIn" /></a>
-    <a href="https://www.kaggle.com/memayanksinha"><img src="https://img.shields.io/badge/Kaggle-0A0A0A?style=for-the-badge&logo=kaggle&logoColor=36BC8B" alt="Kaggle" /></a>
-    <a href="mailto:mayanksinha6009@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=36BC8B" alt="Email" /></a>
-    <img src="https://komarev.com/ghpvc/?username=mayanksinha-dev&label=PROFILE+VIEWS&color=23865E&style=for-the-badge" alt="Profile views" />
+    <a href="https://www.linkedin.com/in/memayanksinha"><img src="https://img.shields.io/badge/LinkedIn-0B1426?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+    <a href="https://www.kaggle.com/memayanksinha"><img src="https://img.shields.io/badge/Kaggle-0B1426?style=for-the-badge&logo=kaggle&logoColor=38BDF8" alt="Kaggle" /></a>
+    <a href="mailto:mayanksinha6009@gmail.com"><img src="https://img.shields.io/badge/Email-0B1426?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+    <img src="https://komarev.com/ghpvc/?username=mayanksinha-dev&label=PROFILE+VIEWS&color=2589F5&style=for-the-badge" alt="Profile views" />
   </p>
 </div>
 
@@ -38,7 +38,7 @@ class MayankSinha:
 
 
 
-## ◈ &nbsp; Technical Arsenal
+## â—ˆ &nbsp; Technical Arsenal
 
 <div align="center">
 
@@ -72,21 +72,21 @@ class MayankSinha:
 
 </div>
 
-## ◈ &nbsp; GitHub Analytics
+## â—ˆ &nbsp; GitHub Analytics
 
 <p align="center">
-  <img src="./assets/analytics-grid.svg" alt="Mayank Sinha — GitHub in numbers: contributions, streak, active days, trend and weekday cadence" width="100%" />
+  <img src="./assets/analytics-grid.svg" alt="Mayank Sinha â€” GitHub in numbers: contributions, streak, active days, trend and weekday cadence" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mayanksinha-dev&hide_title=true&hide_border=true&show_icons=true&theme=dark&bg_color=15192e&text_color=e2e8f0&icon_color=4ade80" alt="Live GitHub statistics" width="65%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mayanksinha-dev&hide_title=true&hide_border=true&show_icons=true&theme=dark&bg_color=101D35&text_color=EAF4FF&icon_color=38BDF8" alt="Live GitHub statistics" width="65%" />
 </p>
 
 
-## ◈ &nbsp; Language Territory
+## â—ˆ &nbsp; Language Territory
 
 <p align="center">
-  <img src="./assets/voronoi-territory.svg" alt="Mayank Sinha — languages by area" width="100%" />
+  <img src="./assets/voronoi-territory.svg" alt="Mayank Sinha â€” languages by area" width="100%" />
 </p>
 
 
@@ -96,16 +96,17 @@ class MayankSinha:
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/mayanksinha-dev/mayanksinha-dev/output/snake.svg" width="100%" />
 </picture>
 
-## ◈ &nbsp; Let's Collaborate
+## â—ˆ &nbsp; Let's Collaborate
 
 I'm interested in AI/ML research collaborations, open-source contributions, and building meaningful AI applications. If you're working on something interesting, I'd love to connect.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/memayanksinha"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-103D2C?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:mayanksinha6009@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-103D2C?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+  <a href="https://www.linkedin.com/in/memayanksinha"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-102A56?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:mayanksinha6009@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-102A56?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
   <br /><br />
-  <i>“Life is the ultimate learning algorithm — observe, adapt, improve, repeat.”</i>
+  <i>â€œLife is the ultimate learning algorithm â€” observe, adapt, improve, repeat.â€</i>
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07110D,50:103D2C,100:36BC8B&height=100&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1A,50:102A56,100:38BDF8&height=100&section=footer" width="100%" alt="" />
 </div>
+
