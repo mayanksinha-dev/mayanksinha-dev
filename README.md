@@ -36,28 +36,7 @@ class MayankSinha:
         return "Observe. Question. Experiment. Improve."
 ```
 
-## ◈ &nbsp; Research & Learning
 
-- Mathematical foundations of machine learning and deep learning
-- Transformer architectures, attention mechanisms and positional encoding
-- LLM efficiency, token optimization and intelligent information retrieval
-- Computer vision, OCR and applied AI systems
-- Algorithmic problem solving and mathematical optimization
-
-**Latest highlighted notebook**
-
-[![Kaggle Notebook](https://img.shields.io/badge/The_Hidden_Geometry_of_Transformers-103D2C?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/code/memayanksinha/the-hidden-geometry-of-transformers)
-
-An exploration of sinusoidal positional encoding and the mathematical intuition behind Transformer architectures.
-
-## ◈ &nbsp; Featured Projects
-
-| Project | What I'm building | Core focus |
-| :--- | :--- | :--- |
-| **AutoComply** | AI-powered packaged commodity compliance verification | Computer Vision · OCR · YOLO |
-| **ReCircle AI** | Intelligent waste marketplace and recycler matching | Applied AI · Sustainability |
-| **AdIntel AI** | AI-assisted campaign analysis and allocation | AI Agents · Decision Systems |
-| **DiaSense AI** | AI-powered healthcare solutions | Healthcare AI · Predictive Modeling |
 
 ## ◈ &nbsp; Technical Arsenal
 
@@ -96,19 +75,12 @@ An exploration of sinusoidal positional encoding and the mathematical intuition 
   <img src="./assets/analytics-grid.svg" alt="Mayank Sinha — GitHub in numbers: contributions, streak, active days, trend and weekday cadence" width="100%" />
 </p>
 
-### what these say
-
-- **Contribution trend** — tracks how my GitHub activity changes over the last 12 weeks.
-- **Current streak** — measures consecutive days of recorded contribution activity.
-- **Weekly cadence** — reveals which days I contribute most often.
-
 ### live data
 
 <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mayanksinha-dev&hide_title=true&hide_border=true&show_icons=true&theme=dark&bg_color=15192e&text_color=e2e8f0&icon_color=4ade80" alt="Live GitHub statistics" width="65%" />
 </p>
 
-<sub>Dashboard refreshed daily through GitHub Actions · Public contribution data.</sub>
 
 ## ◈ &nbsp; Language Territory
 
@@ -116,17 +88,6 @@ An exploration of sinusoidal positional encoding and the mathematical intuition 
   <img src="./assets/voronoi-territory.svg" alt="Mayank Sinha — languages by area" width="100%" />
 </p>
 
-### territory
-
-Python for intelligent systems, C++ for algorithmic problem solving, and web technologies for bringing ideas to life.
-
-### built with it
-
-- **Python** — AutoComply, ReCircle AI and applied machine learning experiments.
-- **C++** — data structures, algorithms and competitive problem solving.
-- **JavaScript** — interactive interfaces for AI-powered applications.
-
-<sub>Territory area approximates each language's share of public repository code bytes. Refreshed daily.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayanksinha-dev/mayanksinha-dev/output/snake-dark.svg" />
