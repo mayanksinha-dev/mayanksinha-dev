@@ -50,10 +50,9 @@ class MayankSinha:
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
 
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=36BC8B" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=36BC8B" alt="Pandas" />
-<img src="https://img.shields.io/badge/YOLO-0D1117?style=flat-square&logo=ultralytics&logoColor=36BC8B" alt="YOLO" />
-<img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=flat-square&logo=huggingface&logoColor=36BC8B" alt="Hugging Face" />
+<img height="48" src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,scikitlearn,opencv,numpy,pandas,huggingface&theme=dark" />
+
+<img height="48" width="48" src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ultralytics.svg" alt="YOLO" />
 
 **Application Development**
 
@@ -74,8 +73,6 @@ class MayankSinha:
 <p align="center">
   <img src="./assets/analytics-grid.svg" alt="Mayank Sinha — GitHub in numbers: contributions, streak, active days, trend and weekday cadence" width="100%" />
 </p>
-
-### live data
 
 <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mayanksinha-dev&hide_title=true&hide_border=true&show_icons=true&theme=dark&bg_color=15192e&text_color=e2e8f0&icon_color=4ade80" alt="Live GitHub statistics" width="65%" />
