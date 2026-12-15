@@ -1,4 +1,4 @@
-﻿<!-- ==================== HEADER ==================== -->
+<!-- ==================== HEADER ==================== -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1A,50:102A56,100:38BDF8&height=170&section=header&text=Mayank%20Sinha&fontSize=48&fontColor=EAF4FF&fontAlignY=37&desc=AI%20%2F%20ML%20Developer%20%7C%20Research%20Enthusiast&descSize=15&descAlignY=60" alt="Mayank Sinha" />
 
@@ -38,7 +38,7 @@ class MayankSinha:
 
 
 
-## â—ˆ &nbsp; Technical Arsenal
+## &#9672; &nbsp; Technical Arsenal
 
 <div align="center">
 
@@ -72,10 +72,10 @@ class MayankSinha:
 
 </div>
 
-## â—ˆ &nbsp; GitHub Analytics
+## &#9672; &nbsp; GitHub Analytics
 
 <p align="center">
-  <img src="./assets/analytics-grid.svg" alt="Mayank Sinha â€” GitHub in numbers: contributions, streak, active days, trend and weekday cadence" width="100%" />
+  <img src="./assets/analytics-grid.svg" alt="Mayank Sinha - GitHub in numbers: contributions, streak, active days, trend and weekday cadence" width="100%" />
 </p>
 
 <p align="center">
@@ -83,10 +83,10 @@ class MayankSinha:
 </p>
 
 
-## â—ˆ &nbsp; Language Territory
+## &#9672; &nbsp; Language Territory
 
 <p align="center">
-  <img src="./assets/voronoi-territory.svg" alt="Mayank Sinha â€” languages by area" width="100%" />
+  <img src="./assets/voronoi-territory.svg" alt="Mayank Sinha - languages by area" width="100%" />
 </p>
 
 
@@ -96,7 +96,7 @@ class MayankSinha:
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/mayanksinha-dev/mayanksinha-dev/output/snake.svg" width="100%" />
 </picture>
 
-## â—ˆ &nbsp; Let's Collaborate
+## &#9672; &nbsp; Let's Collaborate
 
 I'm interested in AI/ML research collaborations, open-source contributions, and building meaningful AI applications. If you're working on something interesting, I'd love to connect.
 
@@ -105,7 +105,7 @@ I'm interested in AI/ML research collaborations, open-source contributions, and 
   <a href="mailto:mayanksinha6009@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-102A56?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
   <br /><br />
-  <i>â€œLife is the ultimate learning algorithm â€” observe, adapt, improve, repeat.â€</i>
+  <i>"Life is the ultimate learning algorithm - observe, adapt, improve, repeat."</i>
   <br /><br />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1A,50:102A56,100:38BDF8&height=100&section=footer" width="100%" alt="" />
 </div>

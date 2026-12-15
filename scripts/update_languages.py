@@ -1,4 +1,4 @@
-﻿"""Render a weighted Voronoi (power diagram) of public repository language bytes."""
+"""Render a weighted Voronoi (power diagram) of public repository language bytes."""
 import json, math, os, urllib.request, urllib.parse
 from collections import Counter
 from datetime import datetime, timezone
@@ -73,12 +73,12 @@ def render(totals=None, out=OUT):
     data = sorted(((k,v) for k,v in (totals or {}).items() if v>0),key=lambda x:(-x[1],x[0]))
     if len(data)>9: data=data[:8]+[('Other',sum(v for _,v in data[8:]))]
     total=sum(v for _,v in data)
-    p=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">','<title id="title">Mayank Sinha â€” languages by area</title>','<desc id="desc">'+escape(', '.join(f'{k}: {v/total:.1%}' for k,v in data) if total else ('Awaiting first data refresh' if totals is None else 'No language bytes found'))+'</desc>']
+    p=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">','<title id="title">Mayank Sinha - languages by area</title>','<desc id="desc">'+escape(', '.join(f'{k}: {v/total:.1%}' for k,v in data) if total else ('Awaiting first data refresh' if totals is None else 'No language bytes found'))+'</desc>']
     def rect(x,y,w,h,fill,stroke='none',r=10): p.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" stroke="{stroke}"/>')
     def txt(x,y,s,size=12,color='#94a3b8',weight=400,anchor='start'):
         p.append(f'<text x="{x}" y="{y}" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(s))}</text>')
     rect(1,1,958,398,'#0d1020','#282e46',18)
-    txt(26,32,'GITHUB / LANGUAGE TERRITORY',11,'#38BDF8',700); txt(26,62,'Mayank Sinha â€” languages by area',24,'#EAF4FF',650)
+    txt(26,32,'GITHUB / LANGUAGE TERRITORY',11,'#38BDF8',700); txt(26,62,'Mayank Sinha - languages by area',24,'#EAF4FF',650)
     txt(934,32,'REPOSITORY LANGUAGE BYTES',11,'#94a3b8',600,'end')
     txt(934,60,'Updated '+str(datetime.now(timezone.utc).date())+' UTC' if totals is not None else 'Awaiting first data refresh',11,anchor='end')
     rect(24,82,560,285,'#101D35','#282e46',13); rect(596,82,340,285,'#101D35','#282e46',13)
@@ -98,7 +98,7 @@ def render(totals=None, out=OUT):
             txt(634,y,label,13,'#EAF4FF',500); txt(918,y,f'{s:.1%}' if s>=.001 else '<0.1%',13,'#EAF4FF',600,'end')
     else:
         txt(304,225,'Language territory appears after refresh' if totals is None else 'No public language data found',13,anchor='middle'); txt(766,225,'No data yet',12,anchor='middle')
-    txt(26,386,'PUBLIC OWNED NON-FORK REPOSITORIES Â· PROFILE REPO EXCLUDED',10,weight=600); txt(934,386,'Area approximates share of bytes, not proficiency',10,anchor='end')
+    txt(26,386,'PUBLIC OWNED NON-FORK REPOSITORIES | PROFILE REPO EXCLUDED',10,weight=600); txt(934,386,'Area approximates share of bytes, not proficiency',10,anchor='end')
     p.append('</svg>'); out.parent.mkdir(parents=True,exist_ok=True); out.write_text('\n'.join(p),encoding='utf-8')
 
 if __name__=='__main__':
