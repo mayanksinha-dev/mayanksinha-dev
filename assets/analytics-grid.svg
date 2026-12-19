@@ -5,7 +5,7 @@
 <text x="26" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="start">GITHUB / ANALYTICS</text>
 <text x="26" y="62" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="650" fill="#EAF4FF" text-anchor="start">Mayank Sinha - in numbers</text>
 <text x="934" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" text-anchor="end">PUBLIC CONTRIBUTIONS</text>
-<text x="934" y="60" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="end">Updated 2026-12-18 UTC</text>
+<text x="934" y="60" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="end">Updated 2026-12-19 UTC</text>
 <rect x="24" y="82" width="296" height="108" rx="13" fill="#101D35" stroke="#282e46"/>
 <text x="41" y="105" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="650" fill="#94a3b8" text-anchor="start">CONTRIBUTIONS</text>
 <text x="41" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#38BDF8" text-anchor="start">57</text>
@@ -27,13 +27,13 @@
 <path d="M52 382.0 L564 382.0" stroke="#282e46" fill="none"/>
 <text x="49" y="386.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">0</text>
 <path d="M52 344.3333333333333 L564 344.3333333333333" stroke="#282e46" fill="none"/>
-<text x="49" y="348.3333333333333" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">14</text>
+<text x="49" y="348.3333333333333" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">9</text>
 <path d="M52 306.6666666666667 L564 306.6666666666667" stroke="#282e46" fill="none"/>
-<text x="49" y="310.6666666666667" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">27</text>
+<text x="49" y="310.6666666666667" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">18</text>
 <path d="M52 269.0 L564 269.0" stroke="#282e46" fill="none"/>
-<text x="49" y="273.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">41</text>
-<polygon points="64,382 64,382.0 108,382.0 152,382.0 196,382.0 240,382.0 284,382.0 328,382.0 372,382.0 416,382.0 460,382.0 504,269.0 548,337.9 548,382" fill="#38BDF8" opacity=".10"/>
-<polyline points="64,382.0 108,382.0 152,382.0 196,382.0 240,382.0 284,382.0 328,382.0 372,382.0 416,382.0 460,382.0 504,269.0 548,337.9" fill="none" stroke="#38BDF8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="49" y="273.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#94a3b8" text-anchor="end">27</text>
+<polygon points="64,382 64,382.0 108,382.0 152,382.0 196,382.0 240,382.0 284,382.0 328,382.0 372,382.0 416,382.0 460,269.0 504,323.4 548,315.0 548,382" fill="#38BDF8" opacity=".10"/>
+<polyline points="64,382.0 108,382.0 152,382.0 196,382.0 240,382.0 284,382.0 328,382.0 372,382.0 416,382.0 460,269.0 504,323.4 548,315.0" fill="none" stroke="#38BDF8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="64" cy="382.0" r="3" fill="#38BDF8"/>
 <circle cx="108" cy="382.0" r="3" fill="#38BDF8"/>
 <circle cx="152" cy="382.0" r="3" fill="#38BDF8"/>
@@ -43,9 +43,9 @@
 <circle cx="328" cy="382.0" r="3" fill="#38BDF8"/>
 <circle cx="372" cy="382.0" r="3" fill="#38BDF8"/>
 <circle cx="416" cy="382.0" r="3" fill="#38BDF8"/>
-<circle cx="460" cy="382.0" r="3" fill="#38BDF8"/>
-<circle cx="504" cy="269.0" r="3" fill="#38BDF8"/>
-<circle cx="548" cy="337.9" r="3" fill="#38BDF8"/>
+<circle cx="460" cy="269.0" r="3" fill="#38BDF8"/>
+<circle cx="504" cy="323.4" r="3" fill="#38BDF8"/>
+<circle cx="548" cy="315.0" r="3" fill="#38BDF8"/>
 <text x="64" y="406" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#94a3b8" text-anchor="start">12 weeks ago</text>
 <text x="548" y="406" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#94a3b8" text-anchor="end">Now</text>
 <rect x="624" y="278" width="24" height="104" rx="4" fill="#20253b" stroke="none"/>
